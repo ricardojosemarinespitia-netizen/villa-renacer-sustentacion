@@ -197,6 +197,25 @@ html.js .slide .lectura.f{opacity:0}html.js .slide .lectura.f.on{opacity:1}
 .ante-p .lectura{font-size:34px;max-width:none}
 </style>
 
+<style id="v4-c">
+/* v4-c: rótulos explicativos del Capítulo III (láminas 22-28) */
+.tarjs{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.tarj{border-top:2px solid var(--texto);padding-top:12px}
+.tarj h3{font-family:var(--sans);font-weight:600;font-size:26px;line-height:1.15;letter-spacing:0;margin-bottom:8px;color:var(--texto)}
+.tarj p{font-size:24px;line-height:1.3;color:var(--texto-2)}
+.slide .lectura{max-width:none}
+.slide .lectura.ancha{max-width:1600px}
+.obj{list-style:none;display:flex;flex-direction:column;gap:12px}
+.obj li{font-size:24px;line-height:1.3;color:var(--texto-2);padding-left:22px;position:relative}
+.obj li::before{content:'';position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--sol-c)}
+.obj li b{color:var(--texto);font-weight:600}
+#redInfo .rot{font-weight:600;color:var(--texto)}
+#redInfo .chip{font-size:22px;padding:4px 10px;margin:0 8px 8px 0}
+#redInfo .chip b{color:var(--calor)}
+#redInfo .def{font-family:var(--serif);font-size:31px;line-height:1.26;color:var(--texto)}
+#redInfo .med{font-size:25px;line-height:1.32;color:var(--texto-2)}
+#redInfo .cita{font-size:24px}
+</style>
 <style id="renders-v31">
 /* v3.1: renders de Blender (esquemas, sin escala) */
 .render{display:block;width:100%;height:auto}
@@ -528,70 +547,93 @@ html.js .slide .lectura.f{opacity:0}html.js .slide .lectura.f.on{opacity:1}
     <span class="div-num r">III</span>
     <h2 class="div-h r mt-m">Marco metodológico</h2>
     <p class="lead r mt-s" style="max-width:760px">Medir y, a la vez, comprender.</p>
+    <p class="apoyo r mt-s" style="max-width:900px">Este capítulo explica cómo se hará la investigación: desde qué paradigma se conoce, con qué muestra, qué categorías se estudian, con qué instrumentos se recogen los datos y cómo se analizan.</p>
   </div>
-  <aside class="notas">Capítulo III, el centro de esta entrega en epistemología: desde qué paradigma conocemos, con quién, qué observamos, con qué técnicas y cómo analizamos.</aside>
+  <aside class="notas">Entramos al Capítulo III, el marco metodológico: la parte que explica cómo vamos a investigar. Lo resumo en una frase: medir y, a la vez, comprender. Medimos el calor con sensores y simulación, y comprendemos cómo lo viven las familias. En las próximas láminas verán, en orden, el paradigma y el diseño, los informantes, las categorías, las técnicas con sus fases, y la propuesta final. Si alguien pregunta qué significa «metodológico»: es el plan de trabajo con el que se obtienen y analizan los datos.</aside>
 </section>
+
 <section class="slide" data-title="Paradigma mixto con predominio cuantitativo" data-cap="Capítulo III" data-id="paradigma">
-  <p class="ceja r">3.1 Paradigma</p>
-  <div class="fila crece" style="gap:48px;align-items:center">
-    <svg id="dibParadigma" class="r" viewBox="0 0 1000 760" width="1000" height="760" role="img" aria-label="Dos círculos: cuantitativo grande y cualitativo pequeño, superpuestos"></svg>
-    <div class="col crece" style="gap:22px">
-      <h2 class="r" style="font-size:62px">Medimos el calor y escuchamos a quienes lo viven</h2>
-      <p class="lectura r"><b>Mixto con predominio cuantitativo:</b> medimos temperatura y humedad y simulamos; las voces de los hogares ayudan a interpretar los números.</p>
-      <p class="apoyo r">Pospositivista · caso único típico · no experimental · transversal</p>
-      <p class="cita r abajo">Hernández-Sampieri y Mendoza (2018); Creswell y Plano Clark (2018); Yin (2018)</p>
+  <p class="ceja r">3.1 Paradigma de investigación · desde dónde conocemos</p>
+  <div class="fila" style="gap:48px;align-items:center">
+    <svg id="dibParadigma" class="r" viewBox="0 0 760 470" width="760" height="470" role="img" aria-label="Esquema sin escala: dos círculos superpuestos, el cuantitativo grande y dominante, el cualitativo pequeño y subordinado"></svg>
+    <div class="col crece" style="gap:20px">
+      <h2 class="r" style="font-size:54px">Medimos el calor y escuchamos a quienes lo viven</h2>
+      <p class="lectura r">Se mide cuánto calor hay en cada apartamento y se escucha cómo lo viven sus hogares. Los números mandan y las voces ayudan a interpretarlos: por eso el paradigma es <b>mixto con predominio cuantitativo</b>.</p>
     </div>
   </div>
-  <aside class="notas">Dibujamos lo cuantitativo grande y lo cualitativo pequeño a propósito: los números mandan, pero la percepción los interpreta. Somos pospositivistas porque el calor existe con independencia de nosotros, aunque solo lo conocemos de forma aproximada: los instrumentos tienen error y la simulación es un modelo. Por eso trabajamos un caso único típico, sin intervenir y en un solo periodo.</aside>
+  <div class="tarjs r mt-s">
+    <div class="tarj"><h3>Paradigma mixto</h3><p>Un paradigma es la postura desde la que se investiga. Mixto significa combinar números y relatos en un mismo estudio: el cuantitativo (CUAN) manda y el cualitativo (cual) interpreta.</p></div>
+    <div class="tarj"><h3>Pospositivista</h3><p>Postura según la cual el calor existe aunque nadie lo mida, pero solo lo conocemos de forma aproximada: los sensores tienen error, los hogares cambian su entorno al habitarlo y la simulación es solo un modelo.</p></div>
+    <div class="tarj"><h3>Estudio de caso único</h3><p>Se estudia a fondo un solo conjunto, Villa Renacer, por ser un caso típico de vivienda de interés prioritario. Sus 12 torres casi iguales permiten comparar apartamentos que difieren solo en piso y orientación.</p></div>
+    <div class="tarj"><h3>No experimental y transversal</h3><p>No se manipulan variables ni se interviene la vivienda: se mide y se compara lo que ya ocurre. Transversal: se mide en un periodo definido, unas semanas del tiempo más cálido, y no durante años.</p></div>
+  </div>
+  <p class="cita r abajo">Hernández-Sampieri y Mendoza (2018); Creswell y Plano Clark (2018); Yin (2018)</p>
+  <aside class="notas">Si preguntan «¿qué es un paradigma?»: es la postura desde la que uno decide qué cuenta como conocimiento y cómo se obtiene. Aquí es mixto porque el problema tiene dos caras: cuánto calor hay, que se mide con números, y cómo lo viven las familias, que se entiende escuchándolas. Dibujamos lo cuantitativo grande y lo cualitativo pequeño a propósito: los números mandan y la percepción los interpreta. Somos pospositivistas porque creemos que el calor existe con independencia de nosotros, aunque solo lo conocemos de forma aproximada: los instrumentos tienen error y la simulación es un modelo. Es un caso único porque Villa Renacer es típico de la vivienda de interés prioritario y sus torres casi iguales permiten comparar. No es experimental porque no intervenimos las viviendas, y es transversal porque medimos en un periodo definido. Para el objetivo 3, además, el alcance es evaluativo: se simulan estrategias.</aside>
 </section>
+
 <section class="slide" data-title="Diseño convergente" data-cap="Capítulo III">
-  <p class="ceja r">3.1 Diseño convergente</p>
-  <h2 class="r" style="font-size:62px">Las mismas semanas, el mismo apartamento</h2>
-  <p class="lectura ancha r mt-s">Recogemos medición y percepción en las mismas semanas y las comparamos: <b>¿el calor que marcan los sensores es el que sienten las personas?</b></p>
-  <svg id="dibConv" class="r crece mt-s" viewBox="0 0 1680 660" width="1680" role="img" aria-label="Flujo: datos cuantitativos y cualitativos convergen en la comparación apartamento por apartamento"></svg>
-  <p class="cita r">Creswell y Plano Clark (2018) · CUAN en mayúsculas: componente dominante</p>
-  <aside class="notas">En el diseño convergente los dos caminos corren a la vez y se encuentran al final. Por eso la comparación es apartamento por apartamento: si el sensor marca un valor y la familia dice otra cosa, esa diferencia es un hallazgo y no un error. Ahí está la integración de los datos.</aside>
+  <p class="ceja r">3.1 Diseño convergente · cómo se juntan los dos tipos de datos</p>
+  <h2 class="r" style="font-size:56px">Las mismas semanas, el mismo apartamento</h2>
+  <p class="lectura ancha r mt-s">Los dos tipos de datos se recogen por separado, en el mismo periodo, y luego se comparan. Es el diseño convergente: permite ver <b>si lo que marcan los sensores es lo que sienten las personas</b>.</p>
+  <svg id="dibConv" class="r crece mt-s" viewBox="0 0 1680 560" width="1680" height="560" role="img" aria-label="Flujo: datos cuantitativos y cualitativos se recogen en las mismas semanas y convergen en la comparación apartamento por apartamento"></svg>
+  <p class="cita r">Creswell y Plano Clark (2018), diseño convergente · Hernández-Sampieri y Mendoza (2018), métodos mixtos</p>
+  <aside class="notas">Si preguntan «¿qué significa CUAN y cual?»: CUAN, en mayúsculas, es el componente cuantitativo, el que pesa más; cual, en minúscula, es el cualitativo, el que acompaña. En el diseño convergente los dos caminos corren a la vez y se encuentran al final: por eso las mediciones y la encuesta se hacen en las mismas semanas y se comparan apartamento por apartamento. Si el sensor marca un valor y la familia dice otra cosa, esa diferencia es un hallazgo y no un error: ahí está la integración de los datos. Cuando pregunten por qué mixto y no solo medir: porque un número de temperatura no dice si esa temperatura es aceptable para quien la vive.</aside>
 </section>
+
 <section class="slide" data-title="Informantes: 8 apartamentos" data-cap="Capítulo III" data-id="informantes">
   <p class="ceja r">3.2 Informantes clave · muestra intencional</p>
-  <div class="fila crece" style="gap:48px">
-    <svg id="dibMuestra" class="r" viewBox="0 0 1100 800" width="1100" height="800" role="img" aria-label="Torre esquemática con fachada oriente y poniente, primer y último piso, dos apartamentos en cada combinación"></svg>
-    <div class="col crece" style="gap:20px">
-      <div class="r" style="display:flex;align-items:flex-end;gap:28px"><p class="cifra" style="font-size:150px">8</p><h2 style="font-size:52px;padding-bottom:10px">apartamentos para contrastar piso y orientación</h2></div>
-      <p class="lectura r"><b>2 por cada combinación</b> de piso (primero o último) y orientación (oriente o poniente). Ocupados, ventilados naturalmente, sin aire acondicionado y con hogares que autoricen los equipos.</p>
-      <p class="apoyo r">1 adulto por hogar · + BIF, informante institucional</p>
-      <p class="cita r abajo">Otzen y Manterola (2017); ASHRAE (2020)</p>
+  <div class="fila" style="gap:48px;align-items:center">
+    <svg id="dibMuestra" class="r" viewBox="0 0 860 400" width="860" height="400" role="img" aria-label="Esquema sin escala: torre con fachada oriente y poniente, primer y último piso, dos apartamentos en cada combinación"></svg>
+    <div class="col crece" style="gap:14px">
+      <div class="r" style="display:flex;align-items:flex-end;gap:24px"><p class="cifra" style="font-size:140px">8</p><h2 style="font-size:46px;padding-bottom:8px">apartamentos para contrastar piso y orientación</h2></div>
+      <p class="lectura r">Ocho apartamentos elegidos a propósito: dos por cada combinación de piso (primero o último) y orientación de la fachada (oriente o poniente). Así se compara solo el efecto del piso y de la orientación, porque todos son del mismo tipo.</p>
     </div>
   </div>
-  <aside class="notas">No medimos los 250 apartamentos: elegimos ocho, dos por cada combinación de piso y fachada, para que la diferencia entre ellos se deba al piso o a la orientación y a nada más. Excluimos los que tienen aire acondicionado o la envolvente modificada, porque el modelo adaptativo solo vale en espacios ventilados naturalmente. Un adulto por hogar responde, y el BIF aporta la mirada institucional.</aside>
+  <div class="tarjs r mt-s">
+    <div class="tarj"><h3>Muestra intencional</h3><p>De los 250 apartamentos de una misma tipología solo se estudian algunos, elegidos con criterio del investigador y no por azar: no se busca representatividad estadística sino cubrir los casos de interés. Los ocho pueden ajustarse al acceso, sin perder las cuatro combinaciones.</p></div>
+    <div class="tarj"><h3>Entran</h3><p>Primer o último piso, con fachada principal al oriente o al poniente; ventilado naturalmente y sin aire acondicionado; ocupado de forma permanente al menos seis meses; con un adulto que responda la encuesta y firme el consentimiento informado.</p></div>
+    <div class="tarj"><h3>Quedan fuera</h3><p>Desocupados o de uso intermitente, con ampliaciones en ventanas o muros, con climatización mecánica o sin permiso para los equipos. El modelo adaptativo de la norma ASHRAE 55, que fija la temperatura interior aceptable según el clima exterior, exige ventilación natural.</p></div>
+    <div class="tarj"><h3>Informantes</h3><p>Un adulto que habite el apartamento de manera habitual responde por cada hogar. Además se consulta al Banco Inmobiliario de Floridablanca (BIF), que gestionó el proyecto, como informante institucional: aporta planos y especificaciones por derecho de petición.</p></div>
+  </div>
+  <p class="cita r abajo">Otzen y Manterola (2017) · ASHRAE (2020), norma 55 sobre condiciones térmicas para la ocupación humana</p>
+  <aside class="notas">Si preguntan «¿por qué 8 apartamentos?»: porque son cuatro combinaciones, primer o último piso por oriente o poniente, y dos apartamentos en cada una; repetir evita que un solo apartamento, con sus particularidades, decida el resultado. Es una muestra inicial: puede ajustarse al acceso y a la aceptación de los hogares, pero sin dejar de cubrir las cuatro combinaciones. «Intencional» significa que elegimos con criterio y no por azar: no buscamos representar estadísticamente a los 250 apartamentos sino cubrir los casos que el estudio necesita comparar. Excluimos los que tienen aire acondicionado o la envolvente modificada porque el modelo adaptativo solo vale en espacios ventilados naturalmente. Un adulto por hogar responde, con consentimiento informado, y el BIF aporta la mirada institucional y los planos.</aside>
 </section>
+
 <section class="slide" data-title="Categorías: red interactiva" data-cap="Capítulo III" data-steps="5" data-red data-id="categorias">
-  <p class="ceja r">3.3 Categorías · pulsa un nodo</p>
+  <p class="ceja r">3.3 Categorías · pulsa un nodo o avanza con la flecha</p>
   <div class="fila crece" style="gap:40px">
-    <svg id="dibRed" class="r" viewBox="0 0 1000 800" width="1000" height="800" role="img" aria-label="Red de cinco categorías y sus subcategorías"></svg>
+    <svg id="dibRed" class="r" viewBox="0 0 1000 800" width="1000" height="800" role="img" aria-label="Esquema sin escala: red de cinco categorías, cada una con sus subcategorías, alrededor del confort en la VIP"></svg>
     <div class="col crece" id="redInfo" style="justify-content:center"></div>
   </div>
-  <aside class="notas">Ordenamos el problema en cinco categorías conectadas. El clima del sector y el apartamento tipo explican el confort; las estrategias pasivas son lo que podemos cambiar; y la viabilidad en VIP decide cuáles sirven de verdad, porque conecta todo con el límite de costo de la pregunta. Recorremos cada una con la flecha.</aside>
+  <aside class="notas">Una categoría es un gran tema que ordena la información; una subcategoría es una parte concreta que se observa o se mide. Ordenamos el problema en cinco categorías conectadas. El confort térmico es lo que queremos explicar y se mide con sensores y encuesta. Las estrategias pasivas son lo que podemos cambiar y se evalúan por simulación. El apartamento tipo y el clima del sector explican el confort y se levantan en campo, en planos y con las series del IDEAM. La viabilidad en VIP decide cuáles estrategias sirven de verdad, porque conecta todo con el límite de costo de la pregunta. Recorremos cada una con la flecha: qué es, cómo se mide y qué autor la define.</aside>
 </section>
+
 <section class="slide" data-title="Técnicas, fases y análisis" data-cap="Capítulo III" data-id="tecnicas">
-  <p class="ceja r">3.4 – 3.5 Cada técnica tiene su objetivo</p>
-  <p class="lectura ancha r"><b>Cinco técnicas:</b> registradores de temperatura y humedad, cuestionario de percepción, ficha de levantamiento, simulación (DesignBuilder) y revisión documental. Cada una responde a un objetivo.</p>
-  <svg id="dibTec" class="r crece mt-s" viewBox="0 0 1680 760" width="1680" role="img" aria-label="Flujo de cinco técnicas hacia tres objetivos y fases"></svg>
-  <p class="cita r">ISO 7726 (Organización Internacional de Normalización, 1998); ISO 10551 (2019); Fanger (1970); Crawley et al. (2001, 2008); Hernández-Sampieri y Mendoza (2018) · Ética: Ley 1581 de 2012</p>
-  <aside class="notas">Lea el esquema de izquierda a derecha: cada técnica alimenta un objetivo. Documentos y levantamiento caracterizan; registradores y cuestionario, en las mismas semanas, analizan; la simulación se valida con lo medido y evalúa las estrategias. Compararemos promedios, máximos y horas fuera de rango por piso y orientación, con consentimiento informado y bajo la Ley 1581 de 2012.</aside>
+  <p class="ceja r">3.4 – 3.5 Técnicas, fases y análisis · cada técnica responde a un objetivo</p>
+  <p class="lectura ancha r">Cinco técnicas, tres fases: primero se describe el caso, después se mide y se pregunta en las mismas semanas, y al final se simula. Cada técnica responde a uno de los tres objetivos específicos de la investigación.</p>
+  <svg id="dibTec" class="r crece mt-s" viewBox="0 0 1680 620" width="1680" height="620" role="img" aria-label="Flujo: cinco técnicas con su instrumento se agrupan en tres fases; abajo, cómo se analizan los datos y las consideraciones éticas"></svg>
+  <p class="cita r" style="font-size:22px">Autores: ISO 7726 (1998); ISO 10551 (2019); Fanger (1970); Crawley et al. (2001, 2008); Hernández-Sampieri y Mendoza (2018); ASHRAE (2020); Ley 1581 de 2012</p>
+  <aside class="notas">Lean el esquema de izquierda a derecha: cada técnica alimenta un objetivo y una fase. La revisión documental y el levantamiento caracterizan; los registradores de datos y el cuestionario, en las mismas semanas, miden y preguntan; la simulación se ajusta con lo medido y evalúa las estrategias. Si preguntan qué es un registrador de datos o datalogger: un sensor pequeño que guarda temperatura y humedad cada cierto tiempo. ISO 7726 es la norma sobre cómo deben ser los instrumentos que miden el ambiente térmico; ISO 10551 trata las escalas para juzgar la sensación térmica. DesignBuilder es el programa y EnergyPlus el motor de cálculo. Compararemos promedios, máximos y horas fuera del rango de confort por piso y orientación, con consentimiento informado y bajo la Ley 1581 de 2012, que protege los datos personales.</aside>
 </section>
+
 <section class="slide oscura" data-title="Propuesta: una guía" data-cap="Capítulo III" data-id="propuesta">
-  <p class="ceja r">3.6 Propuesta</p>
+  <p class="ceja r">3.6 Propuesta · el producto final de la investigación</p>
   <div class="fila crece" style="gap:56px;align-items:center">
-    <svg id="dibGuia" class="r" viewBox="0 0 860 700" width="860" height="700" role="img" aria-label="Guía abierta con un corte y una planta dibujados"></svg>
-    <div class="col crece" style="gap:24px">
-      <h2 class="r" style="font-size:52px">Guía de estrategias bioclimáticas pasivas de bajo costo para el apartamento tipo de Villa Renacer</h2>
-      <p class="lectura r"><b>Prioriza las de mayor efecto,</b> las describe con su aplicación y costo, y orienta a hogares, BIF y diseñadores.</p>
-      <p class="cita r abajo">Pasiva, de bajo costo y replicable · MVCT (2025); Bouzarovski y Petrova (2015)</p>
+    <svg id="dibGuia" class="r" viewBox="0 0 860 720" width="860" height="720" role="img" aria-label="Esquema sin escala: guía abierta con un corte de ventana con protección solar y una lista de estrategias"></svg>
+    <div class="col crece" style="gap:18px">
+      <h2 class="r" style="font-size:44px">Guía de estrategias bioclimáticas pasivas de bajo costo para el apartamento tipo de Villa Renacer</h2>
+      <p class="lectura r">Medir no baja la temperatura; una guía dice qué hacer, dónde y con qué costo. Prioriza las estrategias de mayor efecto y menor costo, y orienta a hogares, BIF y diseñadores. Pasiva significa que no depende de aire acondicionado.</p>
+      <ul class="obj r">
+        <li><b>Priorizar</b> las estrategias de mayor efecto y menor costo, según la medición, la encuesta y la simulación.</li>
+        <li><b>Describir</b> cada una con su ubicación, dimensiones y materiales en el apartamento, y una estimación de su costo.</li>
+        <li><b>Recomendar</b> el uso de ventanas y espacios a los hogares, y criterios de diseño al BIF y a proyectos de VIP en climas similares.</li>
+      </ul>
+      <p class="cita r abajo">Compatible con el costo de la VIP (MVCT, 2025) y con el gasto energético de hogares vulnerables (Bouzarovski y Petrova, 2015)</p>
     </div>
   </div>
-  <aside class="notas">Medir no baja la temperatura; una guía sí dice qué hacer. Por eso el producto final es esta guía, pensada para que un hogar, el BIF o un diseñador de VIP la pueda usar sin equipos y sin salirse del costo. Al no depender de aire acondicionado, también alivia la pobreza energética.</aside>
+  <aside class="notas">La propuesta no es un anexo: es el producto que traduce los resultados en acciones. Una medición o una simulación, por sí solas, no cambian el confort de los hogares; la guía indica qué hacer, dónde y con qué costo. Sus tres objetivos son priorizar las estrategias con mayor efecto y menor costo, describir cada una con su aplicación y su costo estimado, y formular recomendaciones para los hogares, el BIF y los diseñadores de VIP. Se limita a estrategias pasivas, es decir, que no dependen de equipos, y de bajo costo, para no salirse de los límites económicos de la VIP. Al no depender del aire acondicionado, también ayuda a reducir el gasto energético de hogares vulnerables, que es la dimensión económica de la pobreza energética. Es replicable en conjuntos con una tipología similar.</aside>
 </section>
+
 <section class="slide" data-title="Referencias principales" data-cap="Referencias" data-id="referencias">
   <p class="ceja r">Referencias principales · APA 7 · lista completa en el documento</p>
   <div class="r refs" style="columns:2;column-gap:72px;margin-top:20px">
@@ -852,8 +894,8 @@ function linea(g,p,a){var d='M'+p.map(function(q){return q[0].toFixed(1)+' '+q[1
   E('rect',{x:x0,y:y0,width:640,height:640,fill:'none',stroke:'rgba(230,234,227,.3)','stroke-width':1.5,class:'dib'},s);
   E('line',{x1:x0+320,y1:y0,x2:x0+320,y2:y0+640,stroke:'rgba(230,234,227,.3)','stroke-width':1.5},s);E('line',{x1:x0,y1:y0+320,x2:x0+640,y2:y0+320,stroke:'rgba(230,234,227,.3)','stroke-width':1.5},s);
   [[0,0],[1,0],[0,1],[1,1]].forEach(function(p,k){for(var j=0;j<2;j++)E('rect',{x:x0+70+p[0]*320+j*110,y:y0+110+p[1]*320,width:80,height:100,fill:p[0]?'rgba(232,148,110,.35)':'rgba(143,196,204,.35)',stroke:'rgba(230,234,227,.5)','stroke-width':1.5},s)});
-  E('text',{x:x0+160,y:y0-24,'text-anchor':'middle',class:'txm',style:'fill:var(--claro-2)'},'oriente',s);E('text',{x:x0+480,y:y0-24,'text-anchor':'middle',class:'txm',style:'fill:var(--claro-2)'},'poniente',s);
-  E('text',{x:x0+660,y:y0+170,class:'txm',style:'fill:var(--claro-2)'},'último',s);E('text',{x:x0+660,y:y0+490,class:'txm',style:'fill:var(--claro-2)'},'primero',s)})();
+  E('text',{x:x0+160,y:y0-24,'text-anchor':'middle',class:'txm',style:'fill:var(--claro-2)'},'fachada oriente',s);E('text',{x:x0+480,y:y0-24,'text-anchor':'middle',class:'txm',style:'fill:var(--claro-2)'},'fachada poniente',s);
+  E('text',{x:x0+660,y:y0+170,class:'txm',style:'fill:var(--claro-2)'},'último piso',s);E('text',{x:x0+660,y:y0+490,class:'txm',style:'fill:var(--claro-2)'},'primer piso',s);E('text',{x:x0,y:y0+700,class:'txm',style:'fill:var(--claro-2)'},'esquema, sin escala: ocho apartamentos,',s);E('text',{x:x0,y:y0+732,class:'txm',style:'fill:var(--claro-2)'},'dos en cada combinación de piso y fachada',s)})();
 (function(){var s=$('dibCierre');E('path',{d:'M1100 900 A560 700 0 0 1 2220 900',fill:'none',stroke:'var(--sol-c)','stroke-width':2.5,'stroke-dasharray':'3 10',class:'dib lento'},s);
   E('line',{x1:1000,y1:900,x2:1920,y2:900,stroke:'rgba(230,234,227,.4)','stroke-width':1.5},s);E('circle',{cx:1885,cy:840,r:34,fill:'var(--sol-c)'},s);
   var o={x:1460,y:900,s:26};caja(s,o,0,0,0,6,3,14,{der:'rgba(230,234,227,.05)',izq:'rgba(230,234,227,.08)',top:'rgba(230,234,227,.1)',ln:'rgba(230,234,227,.4)',sw:1.5})})();
@@ -944,76 +986,142 @@ function linea(g,p,a){var d='M'+p.map(function(q){return q[0].toFixed(1)+' '+q[1
   E('text',{x:X(1989),y:740,'text-anchor':'middle',class:'txm'},'1989',s);E('text',{x:X(2025),y:740,'text-anchor':'middle',class:'txm'},'2025',s);
   E('text',{x:0,y:776,class:'tx2',style:'font-size:20px'},'NSR-10: reglamento sismorresistente · CONPES: Consejo Nacional de Política',s);E('text',{x:0,y:802,class:'tx2',style:'font-size:20px'},'Económica y Social · UPME: Unidad de Planeación Minero-Energética',s)})();
 
+/* ---------- v4-c: utilidades de texto (ajuste de línea medido con la fuente real) ---------- */
+var FONTS=(document.fonts&&document.fonts.load)?Promise.all(['24px Archivo','600 24px Archivo','34px Newsreader'].map(function(f){return document.fonts.load(f).catch(function(){})})):Promise.resolve();
+function tras(fn){FONTS.then(function(){try{fn()}catch(e){console.error('v4c',e)}})}
+var _cv=document.createElement('canvas').getContext('2d');
+var SERIF='Newsreader, Georgia, serif',SANS='Archivo, Arial, sans-serif';
+/* ML: texto con saltos de línea automáticos. runs: cadena o [{t,b,f}]. Devuelve la altura usada. */
+function ML(p,x,y,w,runs,o){o=o||{};var size=o.size||24,lh=o.lh||Math.round(size*1.3),fam=o.fam||SANS,cls=o.cls||'tx2',anc=o.anchor||'start';
+  if(typeof runs==='string')runs=[{t:runs}];
+  var words=[];runs.forEach(function(r){r.t.split(/\s+/).filter(Boolean).forEach(function(wd){words.push({w:wd,b:!!r.b,f:r.f})})});
+  function wid(wd){_cv.font=(wd.b?'600 ':'')+size+'px '+fam;return _cv.measureText(wd.w).width}
+  _cv.font=size+'px '+fam;var sp=_cv.measureText(' ').width,lines=[],cur=[],cw=0;
+  words.forEach(function(wd){var ww=wid(wd);if(cur.length&&cw+sp+ww>w){lines.push(cur);cur=[wd];cw=ww}else{cw+=(cur.length?sp:0)+ww;cur.push(wd)}});
+  if(cur.length)lines.push(cur);
+  lines.forEach(function(L,i){var t=E('text',{x:x,y:y+i*lh,class:cls,'text-anchor':anc,style:'font-size:'+size+'px'},p);
+    L.forEach(function(wd,k){var ts=E('tspan',{},wd.w+(k<L.length-1?' ':''),t);
+      if(wd.b||wd.f)ts.setAttribute('style',(wd.b?'font-weight:600;':'')+(wd.f?'fill:'+wd.f:(wd.b?'fill:var(--texto)':'')))})});
+  return lines.length*lh}
+function prepDib(svg){[].slice.call(svg.querySelectorAll('.dib')).forEach(function(el){try{var L=el.getTotalLength();el.style.strokeDasharray=L+' '+L;el.style.strokeDashoffset=L}catch(e){}})}
+
 /* ---------- paradigma ---------- */
-(function(){var s=$('dibParadigma');
-  E('circle',{cx:420,cy:380,r:300,fill:'var(--calor)','fill-opacity':.12,stroke:'var(--calor)','stroke-width':4,class:'dib lento'},s);
-  E('circle',{cx:760,cy:380,r:150,fill:'var(--aire-c)','fill-opacity':.14,stroke:'var(--aire-c)','stroke-width':4,'stroke-dasharray':'10 8'},s);
-  E('text',{x:360,y:350,'text-anchor':'middle',class:'txs',style:'font-size:110px;fill:var(--calor)'},'CUAN',s);
-  E('text',{x:360,y:410,'text-anchor':'middle',class:'tx2'},'temperatura · humedad · simulación',s);
-  E('text',{x:800,y:380,'text-anchor':'middle',class:'txs',style:'font-size:56px;fill:var(--aire-c)'},'cual',s);
-  E('text',{x:800,y:420,'text-anchor':'middle',class:'tx2',style:'font-size:22px'},'percepción · prácticas',s);
-  E('text',{x:420,y:730,'text-anchor':'middle',class:'txm'},'dominante',s);E('text',{x:780,y:580,'text-anchor':'middle',class:'txm'},'subordinado',s)})();
+tras(function(){var s=$('dibParadigma'),C='var(--calor)',A='var(--aire-c)';
+  E('circle',{cx:240,cy:215,r:195,fill:C,'fill-opacity':.12,stroke:C,'stroke-width':4,class:'dib lento'},s);
+  E('circle',{cx:600,cy:225,r:120,fill:A,'fill-opacity':.14,stroke:A,'stroke-width':4,'stroke-dasharray':'10 8'},s);
+  E('text',{x:240,y:152,'text-anchor':'middle',class:'txs',style:'font-size:84px;fill:'+C},'CUAN',s);
+  ML(s,240,194,300,'Componente cuantitativo: lo que se mide y se expresa en números.',{anchor:'middle'});
+  ML(s,240,290,300,[{t:'Temperatura, humedad relativa y simulación.',b:1}],{anchor:'middle'});
+  E('text',{x:240,y:376,'text-anchor':'middle',class:'txm'},'dominante',s);
+  E('text',{x:600,y:218,'text-anchor':'middle',class:'txs',style:'font-size:52px;fill:'+A},'cual',s);
+  ML(s,600,256,200,'componente cualitativo',{anchor:'middle',size:22,lh:28});
+  ML(s,600,372,300,[{t:'Subordinado: ',b:1},{t:'percepción y prácticas de adaptación de los hogares; ayudan a interpretar los números.'}],{anchor:'middle',size:22,lh:28});
+  E('text',{x:0,y:466,class:'txm'},'esquema, sin escala',s);
+  prepDib(s)});
 
 /* ---------- convergente ---------- */
-(function(){var s=$('dibConv');
-  function caja2(x,y,w,h,col,dash,t1,t2,t3){var g=E('g',{class:'r'},s);E('rect',{x:x,y:y,width:w,height:h,fill:'var(--fondo)',stroke:col,'stroke-width':4,'stroke-dasharray':dash||'',rx:3},g);
-    E('text',{x:x+28,y:y+48,class:'txm',style:'fill:'+col+';font-weight:500'},t1,g);E('text',{x:x+28,y:y+100,class:'txs',style:'font-size:36px'},t2,g);E('text',{x:x+28,y:y+142,class:'tx2'},t3,g)}
-  E('path',{d:'M560 130 C760 130 720 330 880 330',class:'viento',style:'stroke:var(--calor)'},s);E('path',{d:'M560 530 C760 530 720 330 880 330',class:'viento'},s);E('path',{d:'M1380 330 L1420 330',class:'viento',style:'stroke:var(--sol-c)'},s);
-  caja2(0,40,560,180,'var(--calor)','','CUAN · dominante','Temperatura y humedad','registradores y simulación');
-  caja2(0,440,560,180,'var(--aire-c)','12 8','cual · subordinado','Percepción y adaptación','encuesta y revisión documental');
-  caja2(880,240,500,180,'var(--sol-c)','','mismas semanas','Apartamento a apartamento','por piso y orientación');
-  var g=E('g',{class:'r'},s);E('text',{x:1440,y:300,class:'txs',style:'font-size:46px'},'¿Disconfort',g);E('text',{x:1440,y:352,class:'txs',style:'font-size:46px;fill:var(--calor)'},'medido',g);E('text',{x:1440,y:404,class:'txs',style:'font-size:46px'},'= percibido?',g);
+tras(function(){var s=$('dibConv');
+  function caja(x,y,w,h,col,dash,titulo,cuerpo,i,bw){var g=E('g',{class:'r',style:'--i:'+i},s);
+    E('rect',{x:x,y:y,width:w,height:h,fill:'var(--fondo)',stroke:col,'stroke-width':4,'stroke-dasharray':dash||'',rx:3},g);
+    var th=ML(g,x+30,y+46,w-60,titulo,{size:32,lh:38,fam:SERIF,cls:'txs'});
+    ML(g,x+30,y+46+th-38+40,bw||(w-60),cuerpo,{size:24,lh:30});return g}
+  E('path',{d:'M700 115 C745 115 745 280 790 280',class:'viento',style:'stroke:var(--calor)'},s);
+  E('path',{d:'M700 445 C745 445 745 280 790 280',class:'viento'},s);
+  E('path',{d:'M1230 280 L1290 280',class:'viento',style:'stroke:var(--sol-c)'},s);
+  var g1=caja(0,0,700,230,'var(--calor)','','CUAN · el dato que se mide','CUAN es el componente cuantitativo, lo que se expresa en números: temperatura y humedad relativa registradas en la sala y en una habitación de cada apartamento, y los resultados de la simulación.',2,590);
+  var g2=caja(0,330,700,230,'var(--aire-c)','12 8','cual · el dato que se cuenta','cual es el componente cualitativo, lo que se expresa en palabras: la percepción y las prácticas de adaptación de un adulto por hogar (encuesta) y la revisión documental del proyecto.',3,590);
+  caja(790,110,440,340,'var(--sol-c)','','Se comparan, apartamento por apartamento','Los dos tipos de datos se recogen en el mismo periodo, varias semanas del tiempo más cálido. Después se cruzan en cada apartamento, por piso y orientación, para ver si se confirman o se contradicen.',4);
+  var g=E('g',{class:'r',style:'--i:5'},s);
+  var h=ML(g,1290,150,390,[{t:'¿El disconfort medido es el percibido?'}],{size:40,lh:46,fam:SERIF,cls:'txs'});
+  ML(g,1290,150+h+16,390,'Si el sensor marca un valor y la familia siente otra cosa, esa diferencia no es un error: es un hallazgo. Ahí se integran los dos tipos de datos.',{size:24,lh:30});
   // termómetro y globo de diálogo
-  E('rect',{x:600,y:40,width:30,height:120,rx:15,fill:'none',stroke:'var(--calor)','stroke-width':3},s);E('circle',{cx:615,cy:170,r:22,fill:'var(--calor)'},s);
-  E('path',{d:'M590 470 h120 a10 10 0 0 1 10 10 v60 a10 10 0 0 1 -10 10 h-80 l-20 24 v-24 h-20 a10 10 0 0 1 -10 -10 v-60 a10 10 0 0 1 10 -10 z',fill:'none',stroke:'var(--aire-c)','stroke-width':3},s)})();
+  E('rect',{x:640,y:14,width:20,height:40,rx:10,fill:'none',stroke:'var(--calor)','stroke-width':3},g1);E('circle',{cx:650,cy:62,r:13,fill:'var(--calor)'},g1);
+  E('path',{d:'M630 350 h56 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-34 l-12 14 v-14 h-10 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 z',fill:'none',stroke:'var(--aire-c)','stroke-width':3},g2);
+  prepDib(s)});
 
 /* ---------- muestra ---------- */
-(function(){var s=$('dibMuestra');
-  E('path',{d:'M80 700 A470 560 0 0 1 1020 700',fill:'none',stroke:'var(--sol-c)','stroke-width':2.5,'stroke-dasharray':'3 10'},s);
-  E('circle',{cx:150,cy:420,r:28,fill:'var(--sol-c)'},s);E('text',{x:150,y:380,'text-anchor':'middle',class:'tx2'},'mañana',s);
-  E('circle',{cx:950,cy:420,r:28,fill:'var(--calor)'},s);E('text',{x:950,y:380,'text-anchor':'middle',class:'tx2'},'tarde',s);
-  E('rect',{x:330,y:120,width:440,height:600,fill:'var(--panel)',stroke:'var(--texto)','stroke-width':4,class:'dib'},s);
-  for(var y=180;y<720;y+=60)E('line',{x1:330,y1:y,x2:770,y2:y,stroke:'var(--linea)','stroke-width':1.5},s);
-  E('rect',{x:330,y:120,width:440,height:60,fill:'var(--texto)','fill-opacity':.12},s);E('rect',{x:330,y:660,width:440,height:60,fill:'var(--texto)','fill-opacity':.12},s);
-  [[120,'último piso'],[660,'primer piso']].forEach(function(r){[[350,'var(--aire-c)'],[430,'var(--aire-c)'],[600,'var(--calor)'],[680,'var(--calor)']].forEach(function(c,i){E('rect',{x:c[0],y:r[0]+10,width:70,height:40,fill:c[1],class:'r',style:'--i:'+(3+i)},s)});
-    E('text',{x:550,y:r[0]-14+(r[0]>600?100:0),'text-anchor':'middle',class:'tx',style:'font-weight:600'},r[1],s)});
-  E('text',{x:320,y:700,'text-anchor':'end',class:'tx',style:'fill:var(--aire-c);font-weight:600'},'← fachada oriente',s);E('text',{x:780,y:700,'text-anchor':'start',class:'tx',style:'fill:var(--calor);font-weight:600'},'fachada poniente →',s);
-  E('text',{x:550,y:440,'text-anchor':'middle',class:'txm'},'torre esquemática',s)})();
+tras(function(){var s=$('dibMuestra');
+  E('path',{d:'M60 360 A370 330 0 0 1 800 360',fill:'none',stroke:'var(--sol-c)','stroke-width':2.5,'stroke-dasharray':'3 10'},s);
+  E('circle',{cx:110,cy:194,r:22,fill:'var(--sol-c)'},s);ML(s,128,250,110,'sol de la mañana',{anchor:'start',size:22,lh:28});
+  E('circle',{cx:750,cy:194,r:22,fill:'var(--calor)'},s);ML(s,732,250,110,'sol de la tarde',{anchor:'end',size:22,lh:28});
+  E('rect',{x:240,y:30,width:380,height:330,fill:'var(--panel)',stroke:'var(--texto)','stroke-width':4,class:'dib'},s);
+  E('rect',{x:240,y:30,width:380,height:90,fill:'var(--texto)','fill-opacity':.12},s);E('rect',{x:240,y:270,width:380,height:90,fill:'var(--texto)','fill-opacity':.12},s);
+  for(var y=150;y<270;y+=30)E('line',{x1:240,y1:y,x2:620,y2:y,stroke:'var(--linea)','stroke-width':1.5},s);
+  [[30,'último piso',112],[270,'primer piso',352]].forEach(function(r){
+    [[271,'var(--aire-c)'],[343,'var(--aire-c)'],[461,'var(--calor)'],[533,'var(--calor)']].forEach(function(c,i){E('rect',{x:c[0],y:r[0]+14,width:56,height:36,fill:c[1],class:'r',style:'--i:'+(3+i)},s)});
+    E('text',{x:335,y:r[2],'text-anchor':'middle',class:'tx2',style:'font-size:22px'},'2 apartamentos',s);E('text',{x:525,y:r[2],'text-anchor':'middle',class:'tx2',style:'font-size:22px'},'2 apartamentos',s);
+    E('text',{x:225,y:r[0]+44,'text-anchor':'end',class:'tx',style:'font-weight:600'},r[1],s)});
+  ML(s,430,186,300,'pisos intermedios, fuera de la muestra',{anchor:'middle',size:22,lh:28});
+  E('text',{x:424,y:392,'text-anchor':'end',class:'tx',style:'fill:var(--aire-c);font-weight:600'},'← fachada oriente',s);E('text',{x:436,y:392,'text-anchor':'start',class:'tx',style:'fill:var(--calor);font-weight:600'},'fachada poniente →',s);
+  E('text',{x:860,y:22,'text-anchor':'end',class:'txm'},'esquema, sin escala',s);
+  prepDib(s)});
 
-/* ---------- red de categorías ---------- */
+/* ---------- red de categorías (síncrona: los nodos reciben eventos al cargar) ---------- */
 var CATS=[
- {n:'Confort térmico',x:500,y:150,sub:['condiciones interiores','percepción','adaptación'],def:'Satisfacción con el ambiente térmico; con ventanas abiertas aceptamos un rango más amplio.',aut:'ASHRAE (2020); Fanger (1970); de Dear y Brager (2002); Nicol y Humphreys (2002)'},
- {n:'Estrategias pasivas',x:860,y:380,sub:['ventilación','protección solar','orientación','envolvente'],def:'Diseño que aprovecha el clima para lograr confort sin equipos mecánicos.',aut:'Olgyay (1963); Givoni (1998); Neila (2004); Linden (1999); Serra y Coch (1995); Szokolay (2014)'},
- {n:'Apartamento tipo',x:720,y:690,sub:['piso y orientación','aberturas','materiales'],def:'Rasgos físicos que condicionan el comportamiento térmico; se levantan en campo y en planos.',aut:'Szokolay (2014); Neila (2004)'},
- {n:'Clima del sector',x:280,y:690,sub:['temperatura','humedad','radiación y viento'],def:'Variables del clima local, de las series del IDEAM, que definen qué estrategias funcionan.',aut:'IDEAM (s. f.); Olgyay (1963); Givoni (1992)'},
- {n:'Viabilidad en VIP',x:140,y:380,sub:['costo','compatibilidad normativa'],def:'Una estrategia es viable si no supera el costo de la VIP ni contraviene la norma vigente.',aut:'MVCT (2025); Bouzarovski y Petrova (2015)'}];
+ {n:'Confort térmico',nf:'Confort térmico',x:500,y:150,sub:['condiciones térmicas interiores','percepción térmica','adaptación de los habitantes'],
+  def:'Estado de la mente que expresa satisfacción con el ambiente térmico: el cuerpo pierde el calor que produce. En casas ventiladas naturalmente la gente se adapta y acepta un rango de temperatura más amplio.',
+  med:'Registradores de temperatura y humedad en sala y habitación; cuestionario con la escala de siete puntos de sensación térmica; y comparación con los límites del modelo adaptativo de ASHRAE 55.',
+  aut:'ASHRAE (2020), el confort como estado de la mente; Fanger (1970), el equilibrio de calor; de Dear y Brager (2002) y Nicol y Humphreys (2002), la adaptación.'},
+ {n:'Estrategias pasivas',nf:'Estrategias bioclimáticas pasivas',x:860,y:380,sub:['ventilación natural','protección solar','orientación','envolvente'],
+  def:'Medidas de diseño que aprovechan el clima para lograr confort sin equipos: ventilar con viento y diferencia de temperatura, dar sombra a las ventanas, orientar las fachadas y mejorar muros y cubierta (la envolvente).',
+  med:'Se simulan en el modelo del apartamento (DesignBuilder, con el motor EnergyPlus) y cada una se compara con el estado actual en horas fuera del rango de confort y temperatura máxima.',
+  aut:'Olgyay (1963), Givoni (1998) y Neila (2004), el diseño bioclimático; Linden (1999), la ventilación; Serra y Coch (1995), la protección solar; Szokolay (2014), orientación y envolvente.'},
+ {n:'Apartamento tipo',nf:'Características del apartamento tipo',x:720,y:690,sub:['piso y orientación','aberturas y ventilación cruzada','materiales de la envolvente'],
+  def:'Rasgos físicos y de implantación de la vivienda que condicionan su comportamiento térmico: piso y orientación, tamaño y posición de las ventanas y materiales de muros y cubierta.',
+  med:'Con la ficha de levantamiento en campo (observación estructurada con registro fotográfico) y con los planos y especificaciones que se piden al BIF y a la curaduría.',
+  aut:'Szokolay (2014) y Neila (2004), que identifican esas variables como determinantes del comportamiento térmico de un edificio.'},
+ {n:'Clima del sector',nf:'Condiciones climáticas del sector',x:280,y:690,sub:['temperatura exterior','humedad relativa exterior','radiación solar y viento'],
+  def:'Variables del clima local, afuera del edificio, que determinan qué necesita el confort y qué estrategias son eficaces en Floridablanca.',
+  med:'No se mide de nuevo: se toma de las series de la estación del IDEAM (Instituto de Hidrología, Meteorología y Estudios Ambientales), que también fijan el periodo más cálido para medir.',
+  aut:'IDEAM (s. f.), fuente de los datos; Olgyay (1963) y Givoni (1992), cómo el clima define las necesidades de confort y las estrategias.'},
+ {n:'Viabilidad en VIP',nf:'Viabilidad en vivienda de interés prioritario',x:140,y:380,sub:['costo de implementación','compatibilidad normativa'],
+  def:'Condición por la cual una estrategia puede incorporarse sin superar el límite de costo de la vivienda de interés prioritario (VIP) ni contravenir la norma vigente.',
+  med:'La guía estima el costo de cada estrategia priorizada y revisa su compatibilidad con la norma; se relaciona con el gasto de energía de los hogares vulnerables.',
+  aut:'MVCT (2025), el Ministerio de Vivienda, Ciudad y Territorio, en la norma; Bouzarovski y Petrova (2015), la pobreza energética.'}];
 (function(){var s=$('dibRed'),cx=500,cy=440;
   CATS.forEach(function(c,i){CATS.forEach(function(d,j){if(j>i)E('line',{x1:c.x,y1:c.y,x2:d.x,y2:d.y,stroke:'var(--linea)','stroke-width':1.5},s)});E('line',{x1:cx,y1:cy,x2:c.x,y2:c.y,stroke:'var(--texto-2)','stroke-width':2.5,class:'dib'},s)});
   E('circle',{cx:cx,cy:cy,r:86,fill:'var(--sol-c)'},s);E('text',{x:cx,y:cy-6,'text-anchor':'middle',class:'txs',style:'font-size:30px'},'Confort en',s);E('text',{x:cx,y:cy+30,'text-anchor':'middle',class:'txs',style:'font-size:30px'},'la VIP',s);
-  CATS.forEach(function(c,i){var g=E('g',{class:'nodo','data-paso':i+1,tabindex:0,role:'button','aria-label':c.n},s);
+  CATS.forEach(function(c,i){var g=E('g',{class:'nodo','data-paso':i+1,tabindex:0,role:'button','aria-label':c.nf},s);
     E('circle',{class:'n',cx:c.x,cy:c.y,r:30,fill:'var(--fondo)',stroke:'var(--texto)','stroke-width':3},g);E('text',{class:'tn',x:c.x,y:c.y+9,'text-anchor':'middle',class:'tn txm',style:'fill:var(--texto);font-size:24px'},String.fromCharCode(65+i),g);
     E('text',{x:c.x,y:c.y+(c.y<300?-46:66),'text-anchor':'middle',class:'tx',style:'font-weight:600'},c.n,g)});
+  E('text',{x:0,y:790,class:'txm'},'esquema, sin escala',s);
 })();
 
 /* ---------- técnicas: flujo ---------- */
-(function(){var s=$('dibTec'),T=[['Revisión documental','matriz SECOP, BIF, IDEAM',0],['Observación estructurada','ficha de levantamiento',0],['Medición in situ','registradores T y HR',1],['Encuesta','percepción, 7 puntos',1],['Simulación térmica','DesignBuilder y EnergyPlus',2]],
-  O=[['Fase 1 · Caracterizar','var(--sol-c)'],['Fase 2 · Medir y preguntar','var(--calor)'],['Fase 3 · Simular','var(--aire-c)']];
-  T.forEach(function(t,i){var y=70+i*130,oy=120+t[2]*220,g=E('g',{class:'r',style:'--i:'+(i+2)},s);
-    E('text',{x:0,y:y,class:'tx',style:'font-weight:600'},t[0],g);E('text',{x:0,y:y+36,class:'tx2'},t[1],g);
-    E('path',{d:'M470 '+(y-8)+' C760 '+(y-8)+' 760 '+oy+' 1010 '+oy,fill:'none',stroke:O[t[2]][1],'stroke-width':14,'stroke-opacity':.55,class:'dib'},g)});
-  O.forEach(function(o,i){var y=120+i*220,g=E('g',{class:'r',style:'--i:'+(i+7)},s);E('rect',{x:1010,y:y-50,width:16,height:100,fill:o[1]},g);
-    E('text',{x:1050,y:y+12,class:'txs',style:'font-size:42px'},o[0],g)});
-  E('text',{x:1050,y:610,class:'tx2'},'Análisis: promedios, máximos y horas fuera',s);E('text',{x:1050,y:644,class:'tx2'},'de rango por piso y orientación (ASHRAE, 2020)',s);
-  E('text',{x:1050,y:700,class:'tx2'},'Ética: consentimiento, confidencialidad,',s);E('text',{x:1050,y:734,class:'tx2'},'resultados devueltos a hogares y BIF',s)})();
+tras(function(){var s=$('dibTec'),F=['var(--sol-c)','var(--calor)','var(--aire-c)'];
+  var T=[
+   ['Revisión documental · objetivo 1. ','Matriz de análisis de documentos con planos y especificaciones del SECOP (contratación pública), del BIF y de la curaduría, y las series de clima del IDEAM. Es lo primero: describe el proyecto y el clima del sector.',0],
+   ['Observación estructurada · objetivo 1. ','Ficha de levantamiento con registro fotográfico: en cada apartamento anota orientación, piso, ventanas, materiales de muros y cubierta y ventilación cruzada, sin depender de lo que declaren los hogares.',0],
+   ['Medición ambiental · objetivo 2. ','Registradores de datos (dataloggers): sensores que guardan temperatura y humedad relativa de forma continua, en la sala y en una habitación de cada apartamento, varias semanas del periodo más cálido (norma ISO 7726 sobre instrumentos).',1],
+   ['Encuesta · objetivo 2. ','Cuestionario de percepción que responde un adulto por hogar en esas mismas semanas: sensación térmica en siete puntos, aceptabilidad, preferencia y adaptación (escalas ISO 10551). Antes se prueba en dos hogares ajenos a la muestra.',1],
+   ['Simulación térmica · objetivo 3. ','Modelo del apartamento tipo en DesignBuilder, que calcula con el motor EnergyPlus. Primero se ajusta con lo medido; luego se prueban ventilación, protección solar y envolvente frente al estado actual.',2]];
+  var FA=[['Fase 1 · Caracterizar (objetivo 1). ','Con documentos y levantamiento se describen el clima del sector y el apartamento tipo.'],
+          ['Fase 2 · Medir y preguntar (objetivo 2). ','Se instalan los registradores y se aplica la encuesta en las mismas semanas, para contrastar lo medido con lo percibido.'],
+          ['Fase 3 · Simular (objetivo 3). ','Se construye y valida el modelo y se simulan las estrategias de ventilación natural, protección solar y envolvente.']];
+  var py=0,cy=[];
+  FA.forEach(function(f,i){var g=E('g',{class:'r',style:'--i:'+(7+i)},s),h=ML(g,912,py+22,768,[{t:f[0],b:1},{t:f[1]}],{size:24,lh:30});
+    E('rect',{x:884,y:py,width:12,height:h+6,fill:F[i]},g);cy.push(py+(h+6)/2);py+=h+22});
+  var g=E('g',{class:'r',style:'--i:10'},s),h2=ML(g,912,py+22,768,[{t:'Cómo se analiza. ',b:1},{t:'Estadística descriptiva por piso y orientación: promedios, máximos y horas fuera del rango de confort del modelo adaptativo de ASHRAE 55, que fija la temperatura interior aceptable según la exterior. La encuesta se resume en frecuencias y se contrasta con lo medido en el mismo apartamento.'}],{size:24,lh:30});
+  E('rect',{x:884,y:py,width:12,height:h2+6,fill:'var(--texto-2)'},g);py+=h2+22;
+  var g3=E('g',{class:'r',style:'--i:11'},s),h3=ML(g3,912,py+22,768,[{t:'Ética. ',b:1},{t:'Participación voluntaria con consentimiento informado (cada adulto firma que acepta sabiendo qué se mide); datos personales confidenciales según la Ley 1581 de 2012, de protección de datos; equipos sin intervenir la vivienda; resultados devueltos a hogares y BIF.'}],{size:24,lh:30});
+  E('rect',{x:884,y:py,width:12,height:h3+6,fill:'var(--texto-2)'},g3);
+  T.forEach(function(t,i){var y0=i*124,g=E('g',{class:'r',style:'--i:'+(2+i)},s);if(i)E('line',{x1:0,y1:y0-4,x2:800,y2:y0-4,class:'ln2'},g);
+    ML(g,0,y0+24,800,[{t:t[0],b:1,f:'var(--texto)'},{t:t[1]}],{size:24,lh:29});
+    E('path',{d:'M808 '+(y0+18)+' C850 '+(y0+18)+' 850 '+cy[t[2]]+' 880 '+cy[t[2]],fill:'none',stroke:F[t[2]],'stroke-width':8,'stroke-opacity':.7,class:'dib'},g)});
+  prepDib(s)});
 
 /* ---------- guía ---------- */
-(function(){var s=$('dibGuia');
+tras(function(){var s=$('dibGuia');
   E('path',{d:'M430 120 C330 80 170 80 40 120 L40 620 C170 580 330 580 430 620 Z',fill:'rgba(230,234,227,.06)',stroke:'var(--claro)','stroke-width':3,class:'dib'},s);
   E('path',{d:'M430 120 C530 80 690 80 820 120 L820 620 C690 580 530 580 430 620 Z',fill:'rgba(230,234,227,.06)',stroke:'var(--claro)','stroke-width':3,class:'dib'},s);
   E('rect',{x:120,y:230,width:200,height:220,fill:'none',stroke:'var(--claro)','stroke-width':3},s);E('rect',{x:110,y:220,width:220,height:12,fill:'var(--claro)'},s);E('rect',{x:320,y:270,width:60,height:8,fill:'var(--aire-claro)'},s);
   E('path',{d:'M80 340 L360 340',class:'viento fino'},s);
   for(var i=0;i<3;i++)E('path',{d:'M'+(140+i*60)+' 200 q10 -12 20 0 t20 0',fill:'none',stroke:'var(--ladrillo-claro)','stroke-width':3},s);
-  [[520,200],[520,300],[520,400],[520,500]].forEach(function(p,i){E('rect',{x:p[0],y:p[1]-24,width:28,height:28,fill:i<3?'var(--sol-claro)':'none',stroke:'var(--sol-claro)','stroke-width':2},s);E('line',{x1:p[0]+50,y1:p[1]-10,x2:p[0]+230-(i*30),y2:p[1]-10,stroke:'var(--claro-2)','stroke-width':6,'stroke-linecap':'round'},s)})})();
+  [[520,200],[520,300],[520,400],[520,500]].forEach(function(p,i){E('rect',{x:p[0],y:p[1]-24,width:28,height:28,fill:i<3?'var(--sol-claro)':'none',stroke:'var(--sol-claro)','stroke-width':2},s);E('line',{x1:p[0]+50,y1:p[1]-10,x2:p[0]+230-(i*30),y2:p[1]-10,stroke:'var(--claro-2)','stroke-width':6,'stroke-linecap':'round'},s)});
+  ML(s,40,664,380,'Corte de una ventana: protección solar arriba, ventilación al centro.',{size:22,lh:28,cls:'tx2'});
+  ML(s,450,664,380,'Lista de estrategias priorizadas, cada una con su ubicación, medidas y costo.',{size:22,lh:28,cls:'tx2'});
+  E('text',{x:860,y:22,'text-anchor':'end',class:'txm'},'esquema, sin escala',s);
+  prepDib(s)});
 
 /* ===================== NAVEGACIÓN ===================== */
 var stage=$('stage'),slides=[].slice.call(stage.querySelectorAll('.slide')),N=slides.length,cur=0;
@@ -1038,8 +1146,9 @@ function pintar(sl){var p=sl._paso;
     [].slice.call(sl.querySelectorAll('.anillo')).forEach(function(a){var k=+a.dataset.k;a.style.opacity=(p===0||k===p||(p===4&&k===4))?1:.3;a.querySelector('circle').setAttribute('stroke-width',k===p?5:2)});
     [].slice.call(sl.querySelectorAll('.pt')).forEach(function(a){a.style.opacity=(p===0||+a.dataset.k===p)?1:.25;a.setAttribute('fill',+a.dataset.k===p?'var(--calor)':'var(--texto)')})}
   if(sl.hasAttribute('data-red')){[].slice.call(sl.querySelectorAll('.nodo')).forEach(function(n){n.classList.toggle('cur',+n.dataset.paso===p)});
-    var info=$('redInfo');if(p===0){info.innerHTML='<h2 style="font-size:60px">El clima y el apartamento explican el confort</h2><p class="lectura mt-m"><b>Cinco categorías:</b> confort térmico, estrategias pasivas, características del apartamento, clima del sector y viabilidad en VIP. Las estrategias deben ser viables.</p>'}
-    else{var c=CATS[p-1];info.innerHTML='<p class="ceja">Categoría '+String.fromCharCode(64+p)+'</p><h2 style="font-size:60px">'+c.n+'</h2><div class="mt-m">'+c.sub.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><p class="mt-s" style="font-family:var(--serif);font-size:40px;line-height:1.22">'+c.def+'</p><p class="cita mt-m">'+c.aut+'</p>'}}}
+    var info=$('redInfo');if(p===0){info.innerHTML='<h2 style="font-size:54px">Cinco categorías ordenan lo que se estudia</h2><p class="lectura mt-s">Una categoría es un gran tema que ordena la información; sus subcategorías son las partes que se observan o se miden. Son cinco, todas conectadas con el confort en la VIP. Pulsa un nodo para ver qué es, cómo se mide y quién la define.</p><div class="mt-s">'+CATS.map(function(c,i){return '<span class="chip"><b>'+String.fromCharCode(65+i)+'</b> '+c.nf+'</span>'}).join('')+'</div>'}
+    else{var c=CATS[p-1];info.innerHTML='<p class="ceja" style="margin-bottom:10px">Categoría '+String.fromCharCode(64+p)+' de 5</p><h2 style="font-size:50px">'+c.nf+'</h2><div class="mt-s">'+c.sub.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><p class="def mt-s"><b class="rot">Qué es. </b>'+c.def+'</p><p class="med mt-s"><b class="rot">Cómo se mide. </b>'+c.med+'</p><p class="cita mt-s"><b class="rot">Quién la define. </b>'+c.aut+'</p>'}
+}}
 /* sol del cromo */
 var astro=$('solAstro'),hecho=$('solHecho'),largo=hecho.getTotalLength();hecho.style.strokeDasharray=largo;
 function solCromo(){var t=N>1?cur/(N-1):0;astro.style.transform='translate('+(260-170*Math.cos(Math.PI*t))+'px,'+(56-46*Math.sin(Math.PI*t))+'px)';hecho.style.strokeDashoffset=largo*(1-t);$('barra').style.width=(t*100)+'%'}
